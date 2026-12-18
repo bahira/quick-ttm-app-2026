@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal TTM App</title>
+  <style>
+    body { font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: #111; color: #eee; }
+    h1 { margin-bottom: 0.5rem; }
+    button { padding: 0.75rem 1.5rem; font-size: 1rem; cursor: pointer; background: #0a84ff; color: white; border: none; border-radius: 8px; }
+    button:hover { background: #0066cc; }
+    #count { font-size: 3rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Smallest TTM App</h1>
+  <p>Click to increment</p>
+  <div id="count">0</div>
+  <button onclick="document.getElementById('count').textContent = parseInt(document.getElementById('count').textContent) + 1">+1</button>
+</body>
+</html>
